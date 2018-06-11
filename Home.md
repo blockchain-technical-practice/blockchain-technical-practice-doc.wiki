@@ -12,9 +12,15 @@
 
 <img width="400" height="600" src="https://github.com/blockchain-technical-practice/fabric_sdk_node_study/raw/master/pic/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF%E5%AE%9E%E6%88%98-fabric.jpeg"/>
 
+[购买链接]()
+
+
 《区块链开发实战：以太坊关键技术与案例分析》
 
 <img width="400" height="600" src="https://github.com/blockchain-technical-practice/fabric_sdk_node_study/raw/master/pic/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF%E5%AE%9E%E6%88%98-%E4%BB%A5%E5%A4%AA%E5%9D%8A.jpeg"/>
+
+[购买链接]()
+
 
 ## 组织项目介绍
 
@@ -22,9 +28,7 @@
 
 《区块链开发实战 Hyperledger Fabric关键技术与案例分析》 相关代码在如下项目中
 
-《区块链开发实战 Hyperledger Fabric关键技术与案例分析》 相关代码在如下项目中
-
-- **[fabric_sdk_node_study](https://github.com/blockchain-technical-practice/fabric_sdk_node_study)** faric的nodejs sdk 使用代码样例，对应书的第第八章
+- **<a href="https://github.com/blockchain-technical-practice/fabric_sdk_node_study" target="_blank">fabric_sdk_node_study</a>[]()** faric的nodejs sdk 使用代码样例，对应书的第第八章
 - **[fabric_sdk_go_study](https://github.com/blockchain-technical-practice/fabric_sdk_go_study)** faric的golang sdk 使用代码样例，对应书的第第八章
 - **[fabric_sdk_java_study](https://github.com/blockchain-technical-practice/fabric_sdk_java_study)** faric的java sdk 使用代码样例，对应书的第第八章
 - **[chaincodestudy](https://github.com/blockchain-technical-practice/chaincodestudy)**  Fabric chaincode(链码)使用样例，对应书的第第七章
