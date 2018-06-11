@@ -22,15 +22,22 @@
 
 《区块链开发实战 Hyperledger Fabric关键技术与案例分析》 相关代码在如下项目中
 
-- *[fabric_sdk_node_study](https://github.com/blockchain-technical-practice/fabric_sdk_node_study)* faric的nodejs sdk 使用代码样例，对应书的第第八章
-- *[fabric_sdk_go_study]()* faric的golang sdk 使用代码样例，对应书的第第八章
-- *[fabric_sdk_java_study]()* faric的java sdk 使用代码样例，对应书的第第八章
-- *[chaincodestudy]()*  Fabric chaincode(链码)使用样例，对应书的第第七章
+《区块链开发实战 Hyperledger Fabric关键技术与案例分析》 相关代码在如下项目中
+
+- **[fabric_sdk_node_study](https://github.com/blockchain-technical-practice/fabric_sdk_node_study)** faric的nodejs sdk 使用代码样例，对应书的第第八章
+- **[fabric_sdk_go_study](https://github.com/blockchain-technical-practice/fabric_sdk_go_study)** faric的golang sdk 使用代码样例，对应书的第第八章
+- **[fabric_sdk_java_study](https://github.com/blockchain-technical-practice/fabric_sdk_java_study)** faric的java sdk 使用代码样例，对应书的第第八章
+- **[chaincodestudy](https://github.com/blockchain-technical-practice/chaincodestudy)**  Fabric chaincode(链码)使用样例，对应书的第第七章
 
 《区块链开发实战：以太坊关键技术与案例分析》相关代码在如下项目中
 
-- *truffle-wallet-provider* 以太坊truffle 钱包示例代码
-- *example-truffle-library* 以太坊truffle 库代码示例
+- **[truffle-wallet-provider](https://github.com/blockchain-technical-practice/truffle-wallet-provider)** 以太坊truffle 钱包示例代码
+- **[example-truffle-library](https://github.com/blockchain-technical-practice/example-truffle-library)** 以太坊truffle 库代码示例
+
+
+
+
+
 
 
 
