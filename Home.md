@@ -16,3 +16,24 @@
 ![区块链开发实战：以太坊关键技术与案例分析](https://github.com/blockchain-technical-practice/fabric_sdk_node_study/raw/master/pic/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF%E5%AE%9E%E6%88%98-%E4%BB%A5%E5%A4%AA%E5%9D%8A.jpeg)
 
 
+## 组织项目介绍
+
+本组织中的项目都是已经出版的这两本书的相关的示例项目代码和相关的命令，我们把这些代码和开源，系统帮助读者能够更好的阅读本丛书。代码分来如下：
+
+《区块链开发实战 Hyperledger Fabric关键技术与案例分析》 相关代码在如下项目中
+
+- *fabric_sdk_node_study*
+- *chaincodestudy* 
+- *fabric_sdk_go_study*
+- *fabric_sdk_java_study*
+
+
+《区块链开发实战：以太坊关键技术与案例分析》相关代码在如下项目中
+
+- truffle-wallet-provider
+- example-truffle-library
+
+
+
+
+
