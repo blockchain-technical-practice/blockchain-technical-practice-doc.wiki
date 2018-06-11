@@ -28,7 +28,7 @@
 
 《区块链开发实战 Hyperledger Fabric关键技术与案例分析》 相关代码在如下项目中
 
-- **<a href="https://github.com/blockchain-technical-practice/fabric_sdk_node_study" target="_blank">fabric_sdk_node_study</a>[]()** faric的nodejs sdk 使用代码样例，对应书的第第八章
+- **[fabric_sdk_node_study](https://github.com/blockchain-technical-practice/fabric_sdk_node_study)** faric的nodejs sdk 使用代码样例，对应书的第第八章
 - **[fabric_sdk_go_study](https://github.com/blockchain-technical-practice/fabric_sdk_go_study)** faric的golang sdk 使用代码样例，对应书的第第八章
 - **[fabric_sdk_java_study](https://github.com/blockchain-technical-practice/fabric_sdk_java_study)** faric的java sdk 使用代码样例，对应书的第第八章
 - **[chaincodestudy](https://github.com/blockchain-technical-practice/chaincodestudy)**  Fabric chaincode(链码)使用样例，对应书的第第七章
