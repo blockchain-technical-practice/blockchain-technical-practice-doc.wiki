@@ -39,6 +39,13 @@
 - **[example-truffle-library](https://github.com/blockchain-technical-practice/example-truffle-library)** 以太坊truffle 库代码示例
 
 
+## 问题反馈，
+
+为了帮助读者更好的阅读本书，我们跟中国最大的区块链技术社区区块链兄弟合作，在区块链兄弟上面开设了专栏。如果您在阅读本丛书的过程遇到的问题，可以通过以下连接提交问题
+
+<a href="http://www.blockchainbrother.com/questions/blockchain-technical-practice">点击，提交阅读本书的过程中遇到的问题</a>
+
+
 
 ## 作者心声
 
